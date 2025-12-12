@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="utf-8">
+    <title>ReparationsHuset</title>
+
+    <meta name="robots" content="All">
+    <meta name="author" content="Udgiver">
+    <meta name="copyright" content="Information om copyright">
+
+    <link href="css/styles.css" rel="stylesheet" type="text/css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body{
+            @import url('https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Cal+Sans&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+            font-family: "Montserrat", sans-serif;
+            font-optical-sizing: auto;
+            font-style: normal;
+            background-color: ;
+        }
+        a:focus,
+        a:focus-visible,
+        .nav-link:focus,
+        .nav-link:focus-visible {
+            outline: 3px solid #000000 !important;
+            outline-offset: 6px;
+            box-shadow: none !important;
+        }
+        .special-btn:focus-visible {
+            outline: 3px solid #ffffff !important;
+            outline-offset: 6px;
+        }
+
+        .skip-link {
+            position: absolute;
+            top: -50px;
+            left: 0;
+            background-color: #24462B;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 3px;
+            z-index: 9999;
+            transition: top 0.3s;
+        }
+
+        .skip-link:focus {
+            top: 10px;
+        }
+
+
+        .visually-hidden {
+            position: absolute !important;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0,0,0,0);
+            white-space: nowrap;
+            border: 0;
+        }
+        .hero {
+            background-image: url('img/grøn.png');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        .nav-roof {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            border-left: 650px solid transparent;
+            border-right: 650px solid transparent;
+            border-bottom: 100px solid #24462b;
+            z-index: 1;
+        }
+        .hero-title {
+            font-size: clamp(2.2rem, 5vw, 5rem);
+            line-height: 1.05;
+        }
+        @media (max-width: 1000px) {
+            .hero-title {
+                padding-top: 10%;
+            }
+        }
+        .nav-item { z-index: 2; }
+        .door-btn {
+            width: 140px;
+            height: 220px;
+            border-radius: 80px 80px 0 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .door-btn:hover, .btn:hover {
+            transform: translateY(-10px);
+            opacity: 0.9;
+        }
+        .tekst { line-height: 27px; }
+        p{
+            font-size: large;
+        }
+        .fixed-btn {
+            width: 120px;   /* vælg den bredde du vil have */
+            height: 140px;   /* vælg den højde du vil have */
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .spring{
+
+        }
+        body {
+            font-family: "Montserrat", sans-serif;
+            background-color: #f8f9fa;
+        }
+        .hero {
+            background-color: #24462b;
+            color: #fff;
+            padding: 50px 0;
+            text-align: center;
+        }
+        .card-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+        .card-text {
+            font-size: 0.9rem;
+        }
+        .search-bar {
+            max-width: 600px;
+            margin: 40px auto;
+        }
+    </style>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Spring til indhold</a>
+
+<header>
+    <nav class="navbar navbar-expand-lg nav-item" style="background-color: #AAD4B3">
+        <div class="container col-xs-3">
+            <a class="nav-item mb-2"  href="index.html">
+                <img src="img/logo'.png" width="110" height="110" alt="ReparationsHuset logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                    aria-label="Åbn menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class=" collapse navbar-collapse justify-content-end fw-bolder" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item ms-3" style="color: #0a3622"><a class="nav-link" href="#omos">Om os</a></li>
+                    <li class="nav-item ms-3" style="color: #0a3622"><a class="nav-link" href="#tilgaengelighed">Tilgængelighed</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="nav-roof d-none d-lg-block" aria-hidden="true"></div>
+    </nav>
+
+    <section class="hero ms-lg-5 me-lg-5 mb-0">
+        <div class="container text-center">
+            <h1 class="hero-title fw-bold text-center mb-4" style="color:#ffffff">Guides</h1>
+            <h3 class="text-white col-12 col-lg-8 container pb-5">
+                Guides, tips og tricks til at forlænge levetiden på dine enheder med enkle og tilgængelige videoer!            </h3>
+    </section>
+</header>
+
+<main id="main" class="container my-5">
+    <section id="omos" class="mt-5 col-9">
+        <h2 class="fw-semibold">Om vores guides</h2>
+        <p>Vores videoer er lavet, så alle kan følge med - uanset erfaring. Vi gør det nemt at reparere og optimere dine enheder, spare penge og reducere elektronikaffald.</p>
+        <ul>
+            <li>Step-by-step guides for alle</li>
+            <li>Videoer optimeret med høj tilgængelighed</li>
+            <li>Billigt og miljøvenligt alternativ til nye enheder</li>
+        </ul>
+    </section>
+    <div class="search-bar">
+        <input type="text" id="searchInput" class="form-control" placeholder="Søg i guides...">
+    </div>
+
+    <div id="guides" class="row g-4">
+        <div class="col-md-4">
+            <div class="card">
+                <video class="card-img-top" controls>
+                    <source src="img/video%20eksamen%20semester%203%20(1).mp4" type="video/mp4">
+                    Din browser understøtter ikke video-tagget.
+                </video>
+                <div class="card-body">
+                    <h5 class="card-title">5 tips til længere levetid</h5>
+                    <p class="card-text">Fem simple tips til at holde din telefon stabil og spare penge på reparationer.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <video class="card-img-top" controls>
+                    <source src="img/video2.mp4" type="video/mp4">
+                    Din browser understøtter ikke video-tagget.
+                </video>
+                <div class="card-body">
+                    <h5 class="card-title">Ryd op på din enhed</h5>
+                    <p class="card-text">Sådan frigør du plads og forbedrer ydeevnen på din smartphone eller computer.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <video class="card-img-top" controls>
+                    <source src="img/video3.mp4" type="video/mp4">
+                    Din browser understøtter ikke video-tagget.
+                </video>
+                <div class="card-body">
+                    <h5 class="card-title">Opdater din enhed</h5>
+                    <p class="card-text">Følg vores guide til sikker og nem opdatering af dine enheder til nyeste software.</p>
+                </div>
+            </div>
+        </div>
+        <!-- Tilføj flere kort her -->
+    </div>
+
+</main>
+
+<footer class="container">
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 my-5 py-5 border-top">
+        <div class="col mb-3 text-center">
+            <img class="d-block d-sm-inline" src="img/Asset%203.png" alt="ReparationsHuset logo" style="height:250px">
+        </div>
+        <div class="col text-center text-sm-start"></div>
+        <div class="col mb-3 text-sm-start">
+            <h5>Find os</h5>
+            <ul class="nav flex-column align-items-sm-start">
+                <li class="nav-item mb-2" class="nav-link p-0 text-black">ReparationsHuset</li>
+                <li class="nav-item mb-2" class="nav-link p-0 text-black">Parkvej 33</li>
+                <li class="nav-item mb-2" class="nav-link p-0 text-black">4200 Slagelse</li>
+                <li class="nav-item mb-2" class="nav-link p-0 text-black">Danmark</li>
+            </ul>
+        </div>
+        <div class="col mb-3 text-sm-start">
+            <h5>Kontakt os</h5>
+            <ul class="nav flex-column align-items-sm-start">
+                <li class="nav-item mb-2" class="nav-link p-0 text-black">Telefon: +45 20 96 05 07</></li>
+                <li class="nav-item mb-2" class="nav-link p-0">E-mail: info@reparationshuset.dk</></li>
+            </ul>
+        </div>
+    </div>
+
+    <ul class="social-links list-unstyled d-flex justify-content-center">
+        <li class="m-3"><a href="https://www.instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram fs-1" style="color:#24462b;"></i></a></li>
+        <li class="m-3"><a href="https://www.facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook fs-1" style="color:#24462b;"></i></a></li>
+        <li class="m-3"><a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fab fa-twitter fs-1" style="color:#24462b;"></i></a></li>
+        <li class="m-3"><a href="https://www.tiktok.com" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok fs-1" style="color:#24462b;"></i></a></li>
+    </ul>
+</footer>
+<script>
+    // Enkel søgefunktion til kortene
+    const searchInput = document.getElementById('searchInput');
+    searchInput.addEventListener('input', function() {
+        const filter = this.value.toLowerCase();
+        const cards = document.querySelectorAll('#guides .col-md-4');
+        cards.forEach(card => {
+            const title = card.querySelector('.card-title').textContent.toLowerCase();
+            const desc = card.querySelector('.card-text').textContent.toLowerCase();
+            if (title.includes(filter) || desc.includes(filter)) {
+                card.style.display = '';
+            } else {
+                card.style.display = 'none';
+            }
+        });
+    });
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+</body>
+</html>
